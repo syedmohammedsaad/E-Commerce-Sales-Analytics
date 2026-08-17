@@ -1,64 +1,72 @@
-# E-Commerce Sales Analytics
+# 📊 E-Commerce Sales Analytics
 
-## Project Overview
+## 📌 Project Overview
 
-This project analyzes e-commerce marketplace data using MySQL, SQL, and Microsoft Power BI. The objective is to understand sales performance, customer behavior, product and category performance, delivery operations, payment methods, and customer satisfaction, and provide actionable business recommendations.
+An end-to-end E-Commerce Sales Analytics project focused on analyzing sales performance, product and category revenue, customer behavior, delivery performance, payment methods, and customer reviews.
 
-## Objectives
+The project uses SQL for business analysis and Power BI for interactive dashboard development to transform raw E-Commerce data into meaningful business insights and actionable recommendations.
 
-- Perform data import and validation
-- Conduct SQL-based business analysis
-- Analyze sales and revenue trends
-- Identify top-performing products and categories
-- Analyze customer retention and purchasing behavior
-- Analyze delivery performance
-- Analyze payment methods
-- Analyze customer review scores
-- Develop an interactive Power BI dashboard
-- Generate business recommendations
+## 🎯 Project Objectives
 
-## Tools & Technologies
+- Analyze overall E-Commerce sales and revenue performance.
+- Perform data import, cleaning, validation, and transformation.
+- Conduct SQL-based business analysis.
+- Analyze product and category performance.
+- Understand customer purchasing and retention behavior.
+- Evaluate seller and delivery performance.
+- Analyze payment methods and transaction patterns.
+- Analyze customer review scores.
+- Develop an interactive Power BI dashboard.
+- Generate actionable business insights and recommendations.
 
-- MySQL
+## 🛠️ Technologies Used
+
 - SQL
+- Microsoft Excel
 - Power BI
-- Excel / CSV
-- VS Code
-- GitHub
+- DAX
+- Power Query
+- Data Visualization
+- Git & GitHub
 
-## Dataset Information
+## 📂 Dataset
 
-- Dataset: E-Commerce Marketplace Dataset
-- Total Orders: 99,441
-- Total Customers: 96,096
-- Total Products: 32,951
-- Total Sellers: 3,095
-- Product Revenue: 13.59M
-- Total Sales Value: 15.84M
-- Delivered Orders: 96,476
-- On-Time Delivery Rate: 91.89%
-- Average Customer Rating: 4.09 / 5
+The analysis is based on the Olist Brazilian E-Commerce dataset.
 
-## Project Workflow
+The project includes data related to:
+
+- Customers
+- Orders
+- Order Items
+- Products
+- Payments
+- Reviews
+- Sellers
+- Geolocation
+- Product Category Translation
+
+## 🔄 Project Workflow
 
 1. Data Collection
-2. Data Import into MySQL
+2. Data Import into SQL
 3. Data Cleaning & Validation
 4. SQL Business Analysis
-5. Power BI View Creation
+5. Data Preparation for Power BI
 6. Power BI Dashboard Development
 7. Business Insights
 8. Business Recommendations
 
-## SQL Analysis
+## 🗄️ SQL Analysis
 
-The project contains three SQL scripts:
+The project contains SQL scripts covering different areas of E-Commerce business performance.
+
+### SQL Scripts
 
 - `01_Data_Import_Validation.sql`
 - `02_Business_Analysis.sql`
 - `03_PowerBI_Views.sql`
 
-The SQL analysis covers:
+### SQL Analysis Areas
 
 - Executive KPIs
 - Monthly Sales & Revenue
@@ -71,22 +79,70 @@ The SQL analysis covers:
 - Payment Performance
 - Customer Reviews
 
-## Key Findings
+## 📈 Key Findings
 
-- Monthly revenue increased significantly from 2017 into 2018.
-- Health & Beauty is the leading category by revenue.
-- Watches & Gifts and Bed Bath Table are also major revenue contributors.
-- 96.88% of customers are one-time customers.
-- Only 3.12% of customers are repeat customers.
-- On-time delivery performance is 91.89%.
-- Average delivery time is approximately 12.50 days.
-- Credit cards are the dominant payment method.
-- The average customer rating is 4.09 / 5.
-- Approximately 58% of reviews are 5-star reviews.
-- Customer retention represents the biggest business opportunity.
+- Total product revenue is approximately **13.59M**.
+- Total sales value is approximately **15.84M**.
+- Approximately **96K orders** were delivered.
+- Approximately **88.65K orders** were delivered on time.
+- Approximately **7.83K orders** were delivered late.
+- On-time delivery performance is approximately **91.89%**.
+- Average delivery time is approximately **12.50 days**.
+- **Health & Beauty** is one of the leading revenue-generating product categories.
+- **Watches & Gifts** and **Bed, Bath & Table** are also major revenue contributors.
+- **Credit cards** are the dominant payment method.
+- Customer reviews are strongly concentrated around **4 and 5-star ratings**.
+- The average customer rating is approximately **4.09 / 5**.
+- Repeat customers represent only a small portion of the overall customer base, highlighting a significant customer retention opportunity.
 
+## 💡 Business Insights
 
-## Dashboard Preview
+### 1. Customer Retention
+
+The low proportion of repeat customers indicates that customer retention is a major business opportunity.
+
+**Recommendation:**
+- Introduce loyalty programs.
+- Provide personalized offers to existing customers.
+- Use targeted promotions to encourage repeat purchases.
+
+### 2. Product & Category Performance
+
+A small number of product categories contribute significantly to overall revenue.
+
+**Recommendation:**
+- Focus inventory and marketing efforts on high-performing categories.
+- Identify underperforming categories for optimization.
+- Promote complementary products to increase average order value.
+
+### 3. Delivery Performance
+
+The dashboard shows strong overall on-time delivery performance, but late orders still represent a meaningful operational issue.
+
+**Recommendation:**
+- Monitor sellers and regions with higher delivery delays.
+- Improve logistics coordination.
+- Identify recurring delivery bottlenecks.
+
+### 4. Payment Methods
+
+Credit cards represent the dominant payment method among customers.
+
+**Recommendation:**
+- Continue optimizing the credit-card checkout experience.
+- Maintain multiple payment options for customer convenience.
+- Analyze payment behavior to identify opportunities for improving conversion.
+
+### 5. Customer Reviews
+
+Customer ratings are generally positive, with a large proportion of reviews receiving 4 or 5 stars.
+
+**Recommendation:**
+- Maintain service quality.
+- Investigate low-rated orders to identify recurring issues.
+- Use customer feedback to improve products and delivery services.
+
+## 📊 Dashboard Preview
 
 ### Executive Summary
 
@@ -112,37 +168,45 @@ The SQL analysis covers:
 
 ![Payments & Reviews](Screenshots/Payments%20%26%20Reviews.png)
 
-## Key Business Insights
+## 📊 Power BI Dashboard
 
-- **Customer Retention:** 96.88% of customers are one-time customers, while only 3.12% are repeat customers, making customer retention the biggest growth opportunity.
+The Power BI dashboard provides an interactive view of:
 
-- **Revenue Performance:** Total product revenue is 13.59M and total sales value is 15.84M, with monthly revenue showing strong growth through 2017 and 2018.
+- Overall sales and revenue KPIs
+- Monthly revenue trends
+- Monthly order trends
+- Revenue by product category
+- Top products by revenue
+- Customer retention
+- Payment method analysis
+- Customer review distribution
+- Delivery performance
+- On-time vs late orders
+- Average delivery days
 
-- **Category Performance:** Health & Beauty is the highest-revenue category at approximately 1.26M, followed by Watches & Gifts and Bed Bath Table.
+## 🚀 Business Recommendations
 
-- **Delivery Performance:** 91.89% of delivered orders are on time, while 7,827 orders are late. Improving delivery performance can help reduce customer dissatisfaction.
+- Increase customer retention through loyalty and personalized marketing programs.
+- Focus on high-revenue product categories.
+- Improve delivery performance in regions and sellers with recurring delays.
+- Monitor late orders and identify operational bottlenecks.
+- Maintain strong customer service to preserve high review scores.
+- Use customer and transaction data to develop targeted marketing campaigns.
+- Analyze repeat-purchase behavior to increase customer lifetime value.
 
-- **Customer Satisfaction:** The average customer rating is 4.09 / 5, with 57.78% of reviews receiving 5 stars. However, 11.51% of reviews are 1-star ratings and should be investigated.
+## 📁 Project Files
 
-- **Payment Behavior:** Credit cards are the dominant payment method, accounting for 76,795 payment transactions.
+The repository contains:
 
-- **Customer Geography:** São Paulo has the highest number of customers, followed by Rio de Janeiro and Minas Gerais.
+- SQL scripts for data validation and business analysis.
+- Cleaned E-Commerce datasets.
+- Power BI dashboard.
+- Dashboard screenshots.
+- Supporting analysis files.
+- README documentation.
 
-- **Product Performance:** A small group of top-performing products contributes significantly to overall revenue, highlighting opportunities for focused inventory and marketing strategies.
+## 👤 Author
 
-## Business Recommendations
+**Syed Mohammed Saad**
 
-- Improve customer retention through loyalty programs and personalized offers.
-- Encourage one-time customers to make a second purchase.
-- Provide personalized product recommendations based on previous purchases.
-- Focus marketing and inventory strategies on high-performing categories.
-- Investigate late deliveries by seller, state, product category, and order processing time.
-- Analyze 1-star and 2-star reviews to identify customer pain points.
-- Optimize the credit-card purchasing experience while maintaining alternative payment methods.
-- Focus regional marketing and logistics strategies on high-customer-volume states.
-- Improve customer lifetime value by increasing repeat purchases.
-
-## Author
-
-Syed Mohammed Saad
-
+E-Commerce Sales Analytics | SQL | Power BI | Data Analytics
