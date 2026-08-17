@@ -95,78 +95,6 @@ The project contains SQL scripts covering different areas of E-Commerce business
 - The average customer rating is approximately **4.09 / 5**.
 - Repeat customers represent only a small portion of the overall customer base, highlighting a significant customer retention opportunity.
 
-## 💡 Business Insights
-
-### 1. Customer Retention
-
-The low proportion of repeat customers indicates that customer retention is a major business opportunity.
-
-**Recommendation:**
-- Introduce loyalty programs.
-- Provide personalized offers to existing customers.
-- Use targeted promotions to encourage repeat purchases.
-
-### 2. Product & Category Performance
-
-A small number of product categories contribute significantly to overall revenue.
-
-**Recommendation:**
-- Focus inventory and marketing efforts on high-performing categories.
-- Identify underperforming categories for optimization.
-- Promote complementary products to increase average order value.
-
-### 3. Delivery Performance
-
-The dashboard shows strong overall on-time delivery performance, but late orders still represent a meaningful operational issue.
-
-**Recommendation:**
-- Monitor sellers and regions with higher delivery delays.
-- Improve logistics coordination.
-- Identify recurring delivery bottlenecks.
-
-### 4. Payment Methods
-
-Credit cards represent the dominant payment method among customers.
-
-**Recommendation:**
-- Continue optimizing the credit-card checkout experience.
-- Maintain multiple payment options for customer convenience.
-- Analyze payment behavior to identify opportunities for improving conversion.
-
-### 5. Customer Reviews
-
-Customer ratings are generally positive, with a large proportion of reviews receiving 4 or 5 stars.
-
-**Recommendation:**
-- Maintain service quality.
-- Investigate low-rated orders to identify recurring issues.
-- Use customer feedback to improve products and delivery services.
-
-## 📊 Dashboard Preview
-
-### Executive Summary
-
-![Executive Summary](Screenshots/Executive%20Summary.png)
-
-### Sales & Revenue
-
-![Sales & Revenue](Screenshots/Sales%20%26%20Revenue.png)
-
-### Product & Category Analysis
-
-![Product & Category Analysis](Screenshots/Product%20%26%20Category%20Analysis.png)
-
-### Customer Analysis
-
-![Customer Analysis](Screenshots/Customer%20Analysis.png)
-
-### Delivery & Operations
-
-![Delivery & Operations](Screenshots/Delivery%20%26%20Operations.png)
-
-### Payments & Reviews
-
-![Payments & Reviews](Screenshots/Payments%20%26%20Reviews.png)
 
 ## 📊 Power BI Dashboard
 
@@ -183,6 +111,65 @@ The Power BI dashboard provides an interactive view of:
 - Delivery performance
 - On-time vs late orders
 - Average delivery days
+
+## 📊 Dashboard Preview
+
+
+### Executive Summary
+
+![Executive Summary](Screenshots/Executive%20Summary.png)
+
+
+### Sales & Revenue
+
+![Sales & Revenue](Screenshots/Sales%20%26%20Revenue.png)
+
+
+### Product & Category Analysis
+
+![Product & Category Analysis](Screenshots/Product%20%26%20Category%20Analysis.png)
+
+
+### Customer Analysis
+
+![Customer Analysis](Screenshots/Customer%20Analysis.png)
+
+
+### Delivery & Operations
+
+![Delivery & Operations](Screenshots/Delivery%20%26%20Operations.png)
+
+
+### Payments & Reviews
+
+![Payments & Reviews](Screenshots/Payments%20%26%20Reviews.png)
+
+
+## 💡 Business Insights
+
+### 1. Customer Retention
+
+The low proportion of repeat customers indicates that customer retention is a major business opportunity.
+
+
+### 2. Product & Category Performance
+
+A small number of product categories contribute significantly to overall revenue.
+
+
+### 3. Delivery Performance
+
+The dashboard shows strong overall on-time delivery performance, but late orders still represent a meaningful operational issue.
+
+
+### 4. Payment Methods
+
+Credit cards represent the dominant payment method among customers.
+
+
+### 5. Customer Reviews
+
+Customer ratings are generally positive, with a large proportion of reviews receiving 4 or 5 stars.
 
 ## 🚀 Business Recommendations
 
