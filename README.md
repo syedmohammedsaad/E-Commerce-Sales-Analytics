@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Olist e-commerce sales, customer, product, payment, review and delivery analysis.  
+> **Core stack:** SQL · MySQL · Power BI · DAX · Power Query  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # 📊 E-Commerce Sales Analytics
 
 ## 📌 Project Overview
