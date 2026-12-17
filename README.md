@@ -120,6 +120,18 @@ The Power BI dashboard provides an interactive view of:
 - On-time vs late orders
 - Average delivery days
 
+## Getting Started
+
+1. Clone the repository and inspect the supplied files in `data/`.
+2. Create a MySQL database and import the required Olist dataset tables.
+3. Review and execute the SQL scripts in the `SQl/` folder in the documented analysis order.
+4. Open the Power BI report in `Power BI/` with Power BI Desktop and update the data-source connection if needed.
+5. Use the screenshots in `Screenshots/` to preview the dashboard pages.
+
+The reported totals and percentages are project analysis outputs. Recalculate them against the included dataset and SQL logic if you modify the source data or filters.
+
+---
+
 ## 📊 Dashboard Preview
 
 
